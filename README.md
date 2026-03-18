@@ -1,4 +1,4 @@
-# india_-map_htil
+# india_-map_html
 My first basic HTML project
 <html>
 <head><title>FOOD SHARE</title></head>
